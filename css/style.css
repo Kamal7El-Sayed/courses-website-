@@ -1,0 +1,21 @@
+body{
+    background-color: #181818;
+    color: white !important;
+     font-family: 'DM Sans', sans-serif;
+}
+
+.banner-heading{
+    font-size: 80px;
+
+}
+.border-myopacity{
+    --bs-border-opacity: 0.2;
+} 
+.mycard:hover:hover .mycourse{
+    background-color: #119744;
+    color: white;
+}
+.sidecard{
+    background-color: #181818;
+    color: white;
+}
